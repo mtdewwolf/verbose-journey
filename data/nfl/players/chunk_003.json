@@ -1,0 +1,31 @@
+{
+  "players": [
+    {"id": 504, "first_name": "Zach", "last_name": "Charbonnet", "position": "RB", "jersey_number": "26", "age": 24, "team_id": 31},
+    {"id": 505, "first_name": "Ty", "last_name": "Chandler", "position": "RB", "jersey_number": "32", "age": 27, "team_id": 23},
+    {"id": 506, "first_name": "Tyjae", "last_name": "Spears", "position": "RB", "jersey_number": "2", "age": 24, "team_id": 11},
+    {"id": 507, "first_name": "Zamir", "last_name": "White", "position": "RB", "jersey_number": "3", "age": 25, "team_id": 16},
+    {"id": 508, "first_name": "Miles", "last_name": "Sanders", "position": "RB", "jersey_number": "24", "age": 28, "team_id": 19},
+    {"id": 509, "first_name": "D'Onta", "last_name": "Foreman", "position": "RB", "jersey_number": "27", "age": 28, "team_id": 8},
+    {"id": 511, "first_name": "Dameon", "last_name": "Pierce", "position": "RB", "jersey_number": "31", "age": 25, "team_id": 10},
+    {"id": 512, "first_name": "Kareem", "last_name": "Hunt", "position": "RB", "jersey_number": "29", "age": 30, "team_id": 14},
+    {"id": 513, "first_name": "Jaleel", "last_name": "McLaughlin", "position": "RB", "jersey_number": "38", "age": 25, "team_id": 15},
+    {"id": 514, "first_name": "Joshua", "last_name": "Kelley", "position": "RB", "jersey_number": "25", "age": 27, "team_id": 11},
+    {"id": 516, "first_name": "Keaton", "last_name": "Mitchell", "position": "RB", "jersey_number": "34", "age": 23, "team_id": 6},
+    {"id": 518, "first_name": "Justice", "last_name": "Hill", "position": "RB", "jersey_number": "43", "age": 27, "team_id": 6},
+    {"id": 520, "first_name": "Rico", "last_name": "Dowdle", "position": "RB", "jersey_number": "5", "age": 27, "team_id": 29},
+    {"id": 521, "first_name": "Roschon", "last_name": "Johnson", "position": "RB", "jersey_number": "23", "age": 24, "team_id": 24},
+    {"id": 524, "first_name": "Royce", "last_name": "Freeman", "position": "RB", "jersey_number": "30", "age": 29, "team_id": 24},
+    {"id": 525, "first_name": "Jamaal", "last_name": "Williams", "position": "RB", "jersey_number": "21", "age": 29, "team_id": 26},
+    {"id": 526, "first_name": "Latavius", "last_name": "Murray", "position": "RB", "jersey_number": "28", "age": null, "team_id": 3},
+    {"id": 527, "first_name": "Pierre", "last_name": "Strong Jr.", "position": "RB", "jersey_number": null, "age": 26, "team_id": 22},
+    {"id": 528, "first_name": "Emari", "last_name": "Demercado", "position": "RB", "jersey_number": "31", "age": 26, "team_id": 33},
+    {"id": 529, "first_name": "Elijah", "last_name": "Mitchell", "position": "RB", "jersey_number": "25", "age": 27, "team_id": 14},
+    {"id": 530, "first_name": "Antonio", "last_name": "Gibson", "position": "RB", "jersey_number": "4", "age": 27, "team_id": 1},
+    {"id": 534, "first_name": "Chris", "last_name": "Rodriguez Jr.", "position": "RB", "jersey_number": "36", "age": 25, "team_id": 21},
+    {"id": 537, "first_name": "Samaje", "last_name": "Perine", "position": "RB", "jersey_number": "34", "age": 29, "team_id": 9},
+    {"id": 540, "first_name": "Clyde", "last_name": "Edwards-Helaire", "position": "RB", "jersey_number": null, "age": 26, "team_id": 14},
+    {"id": 541, "first_name": "Dalvin", "last_name": "Cook", "position": "RB", "jersey_number": "20", "age": 29, "team_id": 19}
+  ]
+}
+
+

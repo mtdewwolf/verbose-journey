@@ -1,0 +1,39 @@
+{
+  "teams": [
+    {"id": 1, "name": "Patriots", "full_name": "New England Patriots", "conference": "AFC", "division": "EAST", "abbreviation": "NE"},
+    {"id": 3, "name": "Bills", "full_name": "Buffalo Bills", "conference": "AFC", "division": "EAST", "abbreviation": "BUF"},
+    {"id": 4, "name": "Jets", "full_name": "New York Jets", "conference": "AFC", "division": "EAST", "abbreviation": "NYJ"},
+    {"id": 5, "name": "Dolphins", "full_name": "Miami Dolphins", "conference": "AFC", "division": "EAST", "abbreviation": "MIA"},
+    {"id": 6, "name": "Ravens", "full_name": "Baltimore Ravens", "conference": "AFC", "division": "NORTH", "abbreviation": "BAL"},
+    {"id": 7, "name": "Steelers", "full_name": "Pittsburgh Steelers", "conference": "AFC", "division": "NORTH", "abbreviation": "PIT"},
+    {"id": 8, "name": "Browns", "full_name": "Cleveland Browns", "conference": "AFC", "division": "NORTH", "abbreviation": "CLE"},
+    {"id": 9, "name": "Bengals", "full_name": "Cincinnati Bengals", "conference": "AFC", "division": "NORTH", "abbreviation": "CIN"},
+    {"id": 10, "name": "Texans", "full_name": "Houston Texans", "conference": "AFC", "division": "SOUTH", "abbreviation": "HOU"},
+    {"id": 11, "name": "Titans", "full_name": "Tennessee Titans", "conference": "AFC", "division": "SOUTH", "abbreviation": "TEN"},
+    {"id": 12, "name": "Colts", "full_name": "Indianapolis Colts", "conference": "AFC", "division": "SOUTH", "abbreviation": "IND"},
+    {"id": 13, "name": "Jaguars", "full_name": "Jacksonville Jaguars", "conference": "AFC", "division": "SOUTH", "abbreviation": "JAX"},
+    {"id": 14, "name": "Chiefs", "full_name": "Kansas City Chiefs", "conference": "AFC", "division": "WEST", "abbreviation": "KC"},
+    {"id": 15, "name": "Broncos", "full_name": "Denver Broncos", "conference": "AFC", "division": "WEST", "abbreviation": "DEN"},
+    {"id": 16, "name": "Raiders", "full_name": "Las Vegas Raiders", "conference": "AFC", "division": "WEST", "abbreviation": "LV"},
+    {"id": 17, "name": "Chargers", "full_name": "Los Angeles Chargers", "conference": "AFC", "division": "WEST", "abbreviation": "LAC"},
+    {"id": 18, "name": "Eagles", "full_name": "Philadelphia Eagles", "conference": "NFC", "division": "EAST", "abbreviation": "PHI"},
+    {"id": 19, "name": "Cowboys", "full_name": "Dallas Cowboys", "conference": "NFC", "division": "EAST", "abbreviation": "DAL"},
+    {"id": 20, "name": "Giants", "full_name": "New York Giants", "conference": "NFC", "division": "EAST", "abbreviation": "NYG"},
+    {"id": 21, "name": "Commanders", "full_name": "Washington Commanders", "conference": "NFC", "division": "EAST", "abbreviation": "WSH"},
+    {"id": 22, "name": "Packers", "full_name": "Green Bay Packers", "conference": "NFC", "division": "NORTH", "abbreviation": "GB"},
+    {"id": 23, "name": "Vikings", "full_name": "Minnesota Vikings", "conference": "NFC", "division": "NORTH", "abbreviation": "MIN"},
+    {"id": 24, "name": "Bears", "full_name": "Chicago Bears", "conference": "NFC", "division": "NORTH", "abbreviation": "CHI"},
+    {"id": 25, "name": "Lions", "full_name": "Detroit Lions", "conference": "NFC", "division": "NORTH", "abbreviation": "DET"},
+    {"id": 26, "name": "Saints", "full_name": "New Orleans Saints", "conference": "NFC", "division": "SOUTH", "abbreviation": "NO"},
+    {"id": 27, "name": "Falcons", "full_name": "Atlanta Falcons", "conference": "NFC", "division": "SOUTH", "abbreviation": "ATL"},
+    {"id": 28, "name": "Buccaneers", "full_name": "Tampa Bay Buccaneers", "conference": "NFC", "division": "SOUTH", "abbreviation": "TB"},
+    {"id": 29, "name": "Panthers", "full_name": "Carolina Panthers", "conference": "NFC", "division": "SOUTH", "abbreviation": "CAR"},
+    {"id": 30, "name": "49ers", "full_name": "San Francisco 49ers", "conference": "NFC", "division": "WEST", "abbreviation": "SF"},
+    {"id": 31, "name": "Seahawks", "full_name": "Seattle Seahawks", "conference": "NFC", "division": "WEST", "abbreviation": "SEA"},
+    {"id": 32, "name": "Rams", "full_name": "Los Angeles Rams", "conference": "NFC", "division": "WEST", "abbreviation": "LAR"},
+    {"id": 33, "name": "Cardinals", "full_name": "Arizona Cardinals", "conference": "NFC", "division": "WEST", "abbreviation": "ARI"}
+  ]
+}
+
+
+
